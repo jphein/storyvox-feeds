@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "name": "Buddhist & dharma",
+      "feeds": [
+        {
+          "title": "Tricycle: The Buddhist Review",
+          "description": "Long-form essays, philosophy, book reviews. Daily-ish.",
+          "url": "https://tricycle.org/feed/",
+          "kind": "Text"
+        },
+        {
+          "title": "Lion's Roar",
+          "description": "Contemporary Buddhist wisdom, mindfulness + practice.",
+          "url": "https://www.lionsroar.com/feed/",
+          "kind": "Text"
+        },
+        {
+          "title": "Buddhistdoor Global",
+          "description": "Asian Buddhist news + cultural analysis.",
+          "url": "https://www.buddhistdoor.net/feed/",
+          "kind": "Text"
+        },
+        {
+          "title": "Dharma Seed",
+          "description": "Theravada vipassana + metta talks (Spirit Rock + IMS).",
+          "url": "https://dharmaseed.org/feeds/recordings/",
+          "kind": "AudioPodcast"
+        },
+        {
+          "title": "AudioDharma",
+          "description": "Insight Meditation Center dharma talks (Gil Fronsdal).",
+          "url": "https://feeds.feedburner.com/audiodharma",
+          "kind": "AudioPodcast"
+        },
+        {
+          "title": "Plum Village dharma talks",
+          "description": "Thich Nhat Hanh tradition.",
+          "url": "https://plumvillage.org/feed/audio/dharma-talks/",
+          "kind": "AudioPodcast"
+        },
+        {
+          "title": "Plum Village — The Way Out Is In",
+          "description": "Brother Phap Huu + Jo Confino podcast series.",
+          "url": "https://plumvillage.org/feed/audio/the-way-out-is-in/",
+          "kind": "AudioPodcast"
+        }
+      ]
+    }
+  ]
+}
